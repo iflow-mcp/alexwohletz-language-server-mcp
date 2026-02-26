@@ -1,11 +1,10 @@
 {
-  "name": "language-server-mcp",
+  "name": "@iflow-mcp/alexwohletz-language-server-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "language-server-mcp": "./build/index.js"
+    "iflow-mcp-alexwohletz-language-server-mcp": "./build/index.js"
   },
   "files": [
     "build"
